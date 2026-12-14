@@ -1,0 +1,50 @@
+# Privacy Policy — Galactic Wide Web (Root Bot)
+
+**Effective Date:** December 13, 2026  
+**Developer / Operator:** Drecq (`Drecq87`)  
+**Contact:** Available via the developer profile on the Root Store or GitHub (`https://github.com/Drecq87`)
+
+---
+
+## 1. Overview
+**Galactic Wide Web** ("the Bot") is a community utility bot for the Root platform that provides live *Helldivers 2* Galactic War status reports, Major Order tracking, planet intelligence, High Command news dispatches, and an auto-updating war dashboard.
+
+We collect and store only the minimum technical identifiers required to deliver these features inside your Root community.
+
+---
+
+## 2. What Data We Store and Why
+When a community installs and configures the Bot, it stores the following configuration data in an isolated local SQLite database (`rootsdk.sqlite3`) provisioned per community:
+
+* **Root Channel ID (`channel_id`):** Stored when an administrator runs `!gww-setup` so the Bot knows which channel contains the live war dashboard.
+* **Root Message ID (`message_id`):** Stored when the initial dashboard message is posted so the Bot can edit that single message every 15 minutes instead of posting repeated messages.
+
+**What we do NOT store:**
+* The Bot does **not** log, archive, or store user chat messages, usernames, user IDs, email addresses, IP addresses, or personal profiles.
+* Incoming channel messages are inspected transiently in memory solely to detect command prefixes (`!war`, `!order`, `!planet`, `!news`, `!gww-setup`, `!help`) and are immediately discarded.
+
+---
+
+## 3. Third-Party Services & Data Sharing
+We do **not** sell, rent, trade, or share community data with advertisers, analytics providers, or data brokers.
+
+* **Root Platform:** All Bot execution, storage, and message delivery operate within Root's hosted infrastructure subject to Root's Terms of Service and Privacy Policy.
+* **Helldivers 2 Community War API (`helldiverstrainingmanual.com`):** To answer commands and refresh the dashboard, the Bot makes outbound read-only `GET` requests to retrieve public game war data. No Root user IDs, community IDs, channel IDs, or message contents are sent in these requests.
+
+---
+
+## 4. Data Retention
+* **Dashboard Configuration (`channel_id` and `message_id`):** Retained only while the Bot remains installed in your Root community and a dashboard is configured. If `!gww-setup` is run again in a new channel, the previous record is overwritten immediately.
+* **Bot Removal:** When the Bot is uninstalled from a Root community, its isolated community data store is removed in accordance with Root platform lifecycle management.
+
+---
+
+## 5. How to Request Data Deletion
+Community administrators or users can have stored dashboard configuration data removed at any time by:
+1. **Self-Service:** Deleting the dashboard message in your Root channel and uninstalling **Galactic Wide Web** from **Community settings -> Apps or Bots**.
+2. **Direct Request:** Contacting the developer directly via the support/developer link on the **Galactic Wide Web** Root Store listing or by opening an issue on GitHub (`https://github.com/Drecq87`) with your Root community name. Verified deletion requests are completed within **7 days**.
+
+---
+
+## 6. Changes to This Policy
+If future updates add new features that store additional data, this Privacy Policy will be updated at this URL with a revised Effective Date before those changes are released on the Root Store.
